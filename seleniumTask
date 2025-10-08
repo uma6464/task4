@@ -1,0 +1,48 @@
+package seleniumsample;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class BrowserOpen {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver driver=new ChromeDriver();
+		WebDriver obj=new ChromeDriver();
+		WebDriver aaa=new ChromeDriver();
+		WebDriver bbb=new ChromeDriver();
+		WebDriver ccc=new ChromeDriver();
+		
+		
+		driver.get("https://www.google.com/");
+		obj.get("https://openai.com/index/chatgpt/");
+		aaa.get("https://gct.amypo.com/login");
+		bbb.get("https://codevita.tcsapps.com/blogs/RegistrationGuide.jsp");
+		ccc.get("https://www.ictacademy.in/learnathon/Student/CertificateUpload.aspx");
+		
+		System.out.println("1st Title of the current window is "+ driver.getTitle());
+		System.out.println("2nd Title of the current window is "+obj.getTitle());
+		System.out.println("3rd Title of the current window is "+ aaa.getTitle());
+		System.out.println("4th Title of the current window is "+ bbb.getTitle());
+		System.out.println("5th Title of the current window is "+ ccc.getTitle());
+		//System.out.println("URL of the current page is " + driver.getCurrentUrl());
+		//driver.close();
+		
+		
+		String url = driver.getCurrentUrl();
+		System.out.println(url);
+		String url1= obj.getCurrentUrl();
+		System.out.println(url1);
+		String url2 = aaa.getCurrentUrl();
+		System.out.println(url2);
+		String url3 = bbb.getCurrentUrl();
+		System.out.println(url3);
+		String url4 = ccc.getCurrentUrl();
+		System.out.println(url4);
+		
+		//to close all the browser
+		driver.quit();
+
+	}
+
+}
